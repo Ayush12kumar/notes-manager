@@ -1,0 +1,2 @@
+body{font-family:Arial,sans-serif;padding:20px}nav{display:flex;gap:10px;margin-bottom:20px}.card{border:1px solid #eee;border-radius:8px;max-width:400px;padding:16px}.note-form input,.note-form textarea{margin-bottom:8px;padding:8px;width:100%}.notes-grid{grid-gap:12px;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:12px}.note-card{border:1px solid #ddd;border-radius:8px;padding:12px}.note-actions{display:flex;gap:8px;margin-top:8px}button{cursor:pointer}
+/*# sourceMappingURL=main.cea0cada.css.map*/

@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/static/css/main.cea0cada.css",
+    "main.js": "/static/js/main.f44a1366.js",
+    "index.html": "/index.html",
+    "main.cea0cada.css.map": "/static/css/main.cea0cada.css.map",
+    "main.f44a1366.js.map": "/static/js/main.f44a1366.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cea0cada.css",
+    "static/js/main.f44a1366.js"
+  ]
+}
